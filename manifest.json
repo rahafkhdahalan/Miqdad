@@ -1,0 +1,42 @@
+{
+  "name": "مقداد هب - نظام نقاط البيع",
+  "short_name": "مقداد هب",
+  "description": "نظام نقاط البيع المتكامل لإدارة الإنترنت والكافيه ومساحة العمل",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "any",
+  "lang": "ar",
+  "dir": "rtl",
+  "scope": "./",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "بيع إنترنت",
+      "short_name": "إنترنت",
+      "url": "./index.html#posInternet",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "كافيه",
+      "short_name": "كافيه",
+      "url": "./index.html#posCafe",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
